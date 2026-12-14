@@ -36,6 +36,10 @@ Default mode needs a running local Ollama instance and an already installed mode
 
 The CPU backend invokes a trusted llama-bench executable with zero GPU layers and prefix depth equal to context minus generated tokens. Wall time includes process startup. LoadMS is available for Ollama only. Context values are requested settings. Backends can round or override them. Each configuration gets one excluded warmup and an odd number of timed runs. Incomplete groups cannot win. The recommendation maximizes median decode throughput, not quality, prefill latency or memory efficiency. JSON goes to stdout and summaries to stderr.
 
+## Install a release
+
+Download the executable for your operating system and architecture together with SHA256SUMS.txt from the same release. Compare the file digest with its entry before running. Linux and macOS users can run `shasum -a 256 FILE`, then `chmod +x FILE`. On Windows, use `Get-FileHash FILE -Algorithm SHA256` in PowerShell. Rename the verified executable to `modeldoctor` (keep .exe on Windows) and put it on your PATH.
+
 ## Development
 
 Run `go test ./...` from the repository root. Open [docs/index.html](docs/index.html) locally for a visual quick start.
