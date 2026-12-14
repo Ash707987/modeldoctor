@@ -1,0 +1,113 @@
+{
+  "Backend": "llama-bench CPU",
+  "Model": "work/stories.gguf",
+  "Platform": "windows/amd64",
+  "Cores": 12,
+  "Runs": [
+    {
+      "Context": 128,
+      "Threads": 1,
+      "Tokens": 32,
+      "TPS": 775.97579,
+      "WallMS": 168.5304,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 1,
+      "Tokens": 32,
+      "TPS": 764.981079,
+      "WallMS": 162.4318,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 1,
+      "Tokens": 32,
+      "TPS": 905.387053,
+      "WallMS": 151.5484,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 2,
+      "Tokens": 32,
+      "TPS": 1366.365212,
+      "WallMS": 156.3614,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 2,
+      "Tokens": 32,
+      "TPS": 1336.111331,
+      "WallMS": 132.2419,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 2,
+      "Tokens": 32,
+      "TPS": 1298.174442,
+      "WallMS": 136.0448,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 4,
+      "Tokens": 32,
+      "TPS": 1810.886825,
+      "WallMS": 120.5169,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 4,
+      "Tokens": 32,
+      "TPS": 1561.234546,
+      "WallMS": 119.1282,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 4,
+      "Tokens": 32,
+      "TPS": 1377.683253,
+      "WallMS": 124.3416,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 6,
+      "Tokens": 32,
+      "TPS": 1981.007094,
+      "WallMS": 119.762,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 6,
+      "Tokens": 32,
+      "TPS": 1722.5787,
+      "WallMS": 122.3939,
+      "LoadMS": 0
+    },
+    {
+      "Context": 128,
+      "Threads": 6,
+      "Tokens": 32,
+      "TPS": 1687.203092,
+      "WallMS": 132.8904,
+      "LoadMS": 0
+    }
+  ],
+  "Failures": null,
+  "Best": {
+    "Context": 128,
+    "Threads": 6,
+    "Tokens": 32,
+    "TPS": 1722.5787,
+    "WallMS": 122.3939,
+    "LoadMS": 0
+  }
+}

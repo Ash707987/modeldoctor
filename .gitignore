@@ -1,0 +1,8 @@
+/target/
+/modeldoctor
+/modeldoctor.exe
+*.gguf
+*.jsonl
+!example.jsonl
+.shrink.json
+.DS_Store
